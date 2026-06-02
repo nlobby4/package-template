@@ -1,0 +1,73 @@
+{
+  "[git-commit]": {
+    "editor.defaultFormatter": "joshbolduc.commitlint",
+    "editor.rulers": [72, 100],
+    "editor.wordWrap": "wordWrapColumn",
+    "workbench.editor.restoreViewState": false
+  },
+  "[json]": {
+    "editor.quickSuggestions": {
+      "strings": true
+    }
+  },
+  "[markdown]": {
+    "diffEditor.ignoreTrimWhitespace": false,
+    "editor.wordWrap": "off",
+    "cSpell.advanced.feature.useReferenceProviderRemove": "/^#+\\s/"
+  },
+  "cSpell.advanced.feature.useReferenceProviderWithRename": true,
+  "cSpell.fixSpellingWithRenameProvider": true,
+  "cSpell.useLocallyInstalledCSpellDictionaries": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "always",
+    "source.organizeImports": "never"
+  },
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.detectIndentation": false,
+  "editor.formatOnPaste": false,
+  "editor.formatOnSave": true,
+  "editor.formatOnSaveMode": "file",
+  "editor.formatOnType": false,
+  "editor.rulers": [80],
+  "eslint.format.enable": false,
+  "eslint.run": "onSave",
+  "eslint.validate": [
+    "javascript",
+    "typescript",
+    "json",
+    "jsonc",
+    "json5"
+  ],
+  "eslint.workingDirectories": [
+    {
+      "mode": "auto"
+    }
+  ],
+  "files.associations": {
+    ".gitmessage": "ignore",
+    ".mailmap": "properties",
+    "AUTHORS": "properties",
+    "CODEOWNERS": "properties",
+    "LICENSE": "plaintext",
+    ".markdownlintignore": "ignore",
+    ".husky/*": "shellscript",
+    ".tool-versions": "properties",
+    "dictionary.txt": "properties",
+    ".licenseheader": "plaintext"
+  },
+  "files.autoSave": "off",
+  "jest.jestCommandLine": "npm test --",
+  "jest.runMode": "on-demand",
+  "prettier.requireConfig": true,
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/dist": true,
+    "**/.husky/_/**": true,
+    "**/package-lock.json": true,
+    "**/docs": true,
+    "**/coverage": true,
+    "**/types": true,
+    "**/*.tsbuildinfo": true,
+    "**/*.d.ts": true
+  }
+}

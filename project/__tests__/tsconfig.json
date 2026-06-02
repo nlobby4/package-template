@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "types": ["jest", "node"],
+    "verbatimModuleSyntax": false,
+    "checkJs": false,
+    "noEmit": true
+  },
+  "extends": "../../tsconfig.node.json",
+  "include": ["./**/*.test.*", "./**/*.spec.*"]
+}

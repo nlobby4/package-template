@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "declaration": true,
+    "noEmit": false,
+    "emitDeclarationOnly": true,
+    "declarationDir": "../../dist/types",
+    "declarationMap": true,
+    "allowJs": true,
+    "checkJs": true,
+    "noImplicitAny": false,
+    "noImplicitThis": false,
+    "rootDir": "."
+  },
+  "exclude": [
+    "types/**/*",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "**/__mocks__/**"
+  ],
+  "extends": "../../tsconfig.node.json",
+  "include": ["./**/*"]
+}

@@ -1,0 +1,503 @@
+<!DOCTYPE html><html class="default" lang="en" data-base="./"><head><meta charset="utf-8"/><meta http-equiv="x-ua-compatible" content="IE=edge"/><title>@nlobby4/node-package-template - v1.0.0</title><meta name="description" content="Documentation for @nlobby4/node-package-template"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="assets/style.css"/><link rel="stylesheet" href="assets/highlight.css"/><script defer src="assets/main.js"></script><script async src="assets/icons.js" id="tsd-icons-script"></script><script async src="assets/search.js" id="tsd-search-script"></script><script async src="assets/navigation.js" id="tsd-nav-script"></script><style>
+@media (prefers-color-scheme: dark) {
+  :root {
+    --md-sys-color-primary: #cfbdff;
+    --md-sys-color-on-primary: #381d76;
+    --md-sys-color-primary-container: #4f368e;
+    --md-sys-color-on-primary-container: #e9ddff;
+    --md-sys-color-secondary: #cbc2dc;
+    --md-sys-color-on-secondary: #332d41;
+    --md-sys-color-secondary-container: #4a4458;
+    --md-sys-color-on-secondary-container: #e8def8;
+    --md-sys-color-tertiary: #efb8c8;
+    --md-sys-color-on-tertiary: #4a2532;
+    --md-sys-color-tertiary-container: #633b48;
+    --md-sys-color-on-tertiary-container: #ffd9e3;
+    --md-sys-color-error: #ffb4ab;
+    --md-sys-color-on-error: #690005;
+    --md-sys-color-error-container: #93000a;
+    --md-sys-color-on-error-container: #ffb4ab;
+    --md-sys-color-background: #1c1b1e;
+    --md-sys-color-on-background: #e6e1e6;
+    --md-sys-color-surface: #1c1b1e;
+    --md-sys-color-on-surface: #e6e1e6;
+    --md-sys-color-surface-variant: #49454e;
+    --md-sys-color-on-surface-variant: #cac4cf;
+    --md-sys-color-outline: #948f99;
+    --md-sys-color-outline-variant: #49454e;
+    --md-sys-color-shadow: #000000;
+    --md-sys-color-scrim: #000000;
+    --md-sys-color-inverse-surface: #e6e1e6;
+    --md-sys-color-inverse-on-surface: #313033;
+    --md-sys-color-inverse-primary: #674fa7;
+    --md-sys-color-surface-dim: #141316;
+    --md-sys-color-surface-bright: #3a383c;
+    --md-sys-color-surface-container-lowest: #0f0e11;
+    --md-sys-color-surface-container-low: #1c1b1e;
+    --md-sys-color-surface-container: #201f22;
+    --md-sys-color-surface-container-high: #2b292d;
+    --md-sys-color-surface-container-highest: #363438
+  }
+}
+:root[data-theme="dark"] {
+  --md-sys-color-primary: #cfbdff;
+  --md-sys-color-on-primary: #381d76;
+  --md-sys-color-primary-container: #4f368e;
+  --md-sys-color-on-primary-container: #e9ddff;
+  --md-sys-color-secondary: #cbc2dc;
+  --md-sys-color-on-secondary: #332d41;
+  --md-sys-color-secondary-container: #4a4458;
+  --md-sys-color-on-secondary-container: #e8def8;
+  --md-sys-color-tertiary: #efb8c8;
+  --md-sys-color-on-tertiary: #4a2532;
+  --md-sys-color-tertiary-container: #633b48;
+  --md-sys-color-on-tertiary-container: #ffd9e3;
+  --md-sys-color-error: #ffb4ab;
+  --md-sys-color-on-error: #690005;
+  --md-sys-color-error-container: #93000a;
+  --md-sys-color-on-error-container: #ffb4ab;
+  --md-sys-color-background: #1c1b1e;
+  --md-sys-color-on-background: #e6e1e6;
+  --md-sys-color-surface: #1c1b1e;
+  --md-sys-color-on-surface: #e6e1e6;
+  --md-sys-color-surface-variant: #49454e;
+  --md-sys-color-on-surface-variant: #cac4cf;
+  --md-sys-color-outline: #948f99;
+  --md-sys-color-outline-variant: #49454e;
+  --md-sys-color-shadow: #000000;
+  --md-sys-color-scrim: #000000;
+  --md-sys-color-inverse-surface: #e6e1e6;
+  --md-sys-color-inverse-on-surface: #313033;
+  --md-sys-color-inverse-primary: #674fa7;
+  --md-sys-color-surface-dim: #141316;
+  --md-sys-color-surface-bright: #3a383c;
+  --md-sys-color-surface-container-lowest: #0f0e11;
+  --md-sys-color-surface-container-low: #1c1b1e;
+  --md-sys-color-surface-container: #201f22;
+  --md-sys-color-surface-container-high: #2b292d;
+  --md-sys-color-surface-container-highest: #363438
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --md-sys-color-primary: #674fa7;
+    --md-sys-color-on-primary: #ffffff;
+    --md-sys-color-primary-container: #e9ddff;
+    --md-sys-color-on-primary-container: #22005d;
+    --md-sys-color-secondary: #625b71;
+    --md-sys-color-on-secondary: #ffffff;
+    --md-sys-color-secondary-container: #e8def8;
+    --md-sys-color-on-secondary-container: #1e192b;
+    --md-sys-color-tertiary: #7e5260;
+    --md-sys-color-on-tertiary: #ffffff;
+    --md-sys-color-tertiary-container: #ffd9e3;
+    --md-sys-color-on-tertiary-container: #31101d;
+    --md-sys-color-error: #ba1a1a;
+    --md-sys-color-on-error: #ffffff;
+    --md-sys-color-error-container: #ffdad6;
+    --md-sys-color-on-error-container: #410002;
+    --md-sys-color-background: #fffbff;
+    --md-sys-color-on-background: #1c1b1e;
+    --md-sys-color-surface: #fffbff;
+    --md-sys-color-on-surface: #1c1b1e;
+    --md-sys-color-surface-variant: #e7e0ec;
+    --md-sys-color-on-surface-variant: #49454e;
+    --md-sys-color-outline: #7a757f;
+    --md-sys-color-outline-variant: #cac4cf;
+    --md-sys-color-shadow: #000000;
+    --md-sys-color-scrim: #000000;
+    --md-sys-color-inverse-surface: #313033;
+    --md-sys-color-inverse-on-surface: #f4eff4;
+    --md-sys-color-inverse-primary: #cfbdff;
+    --md-sys-color-surface-dim: #ddd8dd;
+    --md-sys-color-surface-bright: #fdf8fd;
+    --md-sys-color-surface-container-lowest: #ffffff;
+    --md-sys-color-surface-container-low: #f7f2f7;
+    --md-sys-color-surface-container: #f2ecf1;
+    --md-sys-color-surface-container-high: #ece7eb;
+    --md-sys-color-surface-container-highest: #e6e1e6
+  }
+}
+:root[data-theme="light"] {
+  --md-sys-color-primary: #674fa7;
+  --md-sys-color-on-primary: #ffffff;
+  --md-sys-color-primary-container: #e9ddff;
+  --md-sys-color-on-primary-container: #22005d;
+  --md-sys-color-secondary: #625b71;
+  --md-sys-color-on-secondary: #ffffff;
+  --md-sys-color-secondary-container: #e8def8;
+  --md-sys-color-on-secondary-container: #1e192b;
+  --md-sys-color-tertiary: #7e5260;
+  --md-sys-color-on-tertiary: #ffffff;
+  --md-sys-color-tertiary-container: #ffd9e3;
+  --md-sys-color-on-tertiary-container: #31101d;
+  --md-sys-color-error: #ba1a1a;
+  --md-sys-color-on-error: #ffffff;
+  --md-sys-color-error-container: #ffdad6;
+  --md-sys-color-on-error-container: #410002;
+  --md-sys-color-background: #fffbff;
+  --md-sys-color-on-background: #1c1b1e;
+  --md-sys-color-surface: #fffbff;
+  --md-sys-color-on-surface: #1c1b1e;
+  --md-sys-color-surface-variant: #e7e0ec;
+  --md-sys-color-on-surface-variant: #49454e;
+  --md-sys-color-outline: #7a757f;
+  --md-sys-color-outline-variant: #cac4cf;
+  --md-sys-color-shadow: #000000;
+  --md-sys-color-scrim: #000000;
+  --md-sys-color-inverse-surface: #313033;
+  --md-sys-color-inverse-on-surface: #f4eff4;
+  --md-sys-color-inverse-primary: #cfbdff;
+  --md-sys-color-surface-dim: #ddd8dd;
+  --md-sys-color-surface-bright: #fdf8fd;
+  --md-sys-color-surface-container-lowest: #ffffff;
+  --md-sys-color-surface-container-low: #f7f2f7;
+  --md-sys-color-surface-container: #f2ecf1;
+  --md-sys-color-surface-container-high: #ece7eb;
+  --md-sys-color-surface-container-highest: #e6e1e6
+}
+</style><link rel="stylesheet" href="assets/material-style.css"/></head><body><script>document.documentElement.dataset.theme = localStorage.getItem("tsd-theme") || "os";document.body.style.display="none";setTimeout(() => window.app?app.showPage():document.body.style.removeProperty("display"),500)</script><header class="tsd-page-toolbar"><div class="tsd-toolbar-contents container"><a href="index.html" class="title">@nlobby4/node-package-template - v1.0.0</a><div id="tsd-toolbar-links"></div><button id="tsd-search-trigger" class="tsd-widget" aria-label="Search"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-search"></use></svg></button><dialog id="tsd-search" aria-label="Search"><input role="combobox" id="tsd-search-input" aria-controls="tsd-search-results" aria-autocomplete="list" aria-expanded="true" autocapitalize="off" autocomplete="off" placeholder="Search the docs" maxLength="100"/><ul role="listbox" id="tsd-search-results"></ul><div id="tsd-search-status" aria-live="polite" aria-atomic="true"><div>Preparing search index...</div></div></dialog><a href="#" class="tsd-widget menu" id="tsd-toolbar-menu-trigger" data-toggle="menu" aria-label="Menu"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-menu"></use></svg></a></div></header><div class="container container-main"><div class="col-content"><div class="tsd-page-title"><h1>@nlobby4/node-package-template - v1.0.0</h1></div><div class="tsd-panel tsd-typography"><!-- ? ############################################# -->
+<!-- ? Links -->
+<!--
+  Shields: https://shields.io/
+  Unicode: https://www.amp-what.com/
+  Spaces:  https://jkorpela.fi/chars/spaces.html
+-->
+<!-- ? ############################################# -->
+<!-- ? Header -->
+<p><a id="readme-top"></a></p>
+<h1 align="center">
+<p><img src="https://media.githubusercontent.com/media/nlobby4/organization/refs/heads/main/project/repo/readme/logo-readme.png" alt="nlobby4"><img src="https://media.githubusercontent.com/media/nlobby4/organization/refs/heads/main/project/repo/readme/banner-readme.png" alt="banner"></p>
+<p><a href="https://github.com/nlobby4"><img src="https://img.shields.io/badge/founded:2024-black?logo=github" alt="founded"></a>
+<a href="https://www.npmjs.com/org/nlobby4"><img src="https://img.shields.io/badge/npm%20packages-black?logo=npm&amp;color=000000" alt="npm"></a>
+<a href="https://nlobby4.org"><img src="https://img.shields.io/badge/nlobby4.org-black?logo=firefoxbrowser&amp;logoColor=white&amp;color=000000" alt="website"></a>
+<a href="https://discord.gg/flockmod/"><img src="https://img.shields.io/badge/discord-black?logo=discord&amp;logoColor=white" alt="discord"></a>
+<a href="https://flockmod.com/r/nlobby4"><img src="https://img.shields.io/badge/r/nlobby4-black" alt="flockmod"></a></p>
+</h1>
+<!-- ? ############################################# -->
+<!-- ? Description -->
+<p>This repository is a template for creating standalone packages for node and
+utilities that do not use browser APIs. It provides a preconfigured development
+environment with a extensive set of common tools and workflows for linting,
+formatting, testing, releasing and more.</p>
+<p>If your package does not need to be a standalone repository, consider
+contributing to the <a href="https://github.com/nlobby4/packages">packages monorepo</a>
+instead.</p>
+<p>If this is not what you are looking for, check out the other available
+<a href="https://github.com/orgs/nlobby4/repositories?q=template%3Atrue+archived%3Afalse">templates</a>.</p>
+<!-- ? ############################################# -->
+<!-- ? URLs -->
+<!-- markdownlint-disable MD013 -->
+<div align="center">
+  <span>ⓘ <a href="https://nlobby4.org/news/">[NEWS]</a></span>
+  <span> 🖂 <a href="mailto:contact@nlobby4.org">[CONTACT]</a></span>
+  <span> ★ <a href="../../issues/new?template=feature.yml">[REQUEST FEATURE]</a></span>
+  <span> &#x26A0;&#xFE0E; <a href="../../issues/new?template=bug.yml">[REPORT BUG]</a></span>
+</div>
+<br>
+<!-- markdownlint-enable MD013 -->
+<!-- ? ############################################# -->
+<!-- ? Table of Contents -->
+<details>
+  <summary>Table of Contents</summary>
+  <ol>
+    <li>
+      <a href="#usage">Usage</a>
+      <ul>
+        <li><a href="#a-copy-to-an-existing-repository">A. Copy to an Existing Repository</a></li>
+        <li><a href="#b-start-a-new-repository">B. Start a New Repository</a></li>
+      </ul>
+    </li>
+    <li><a href="#what-is-included">What Is Included</a></li>
+    <li><a href="#apply-these-changes">Apply These Changes</a></li>
+    <li><a href="#for-outside-collaborators">For Outside Collaborators</a></li>
+  </ol>
+</details>
+<!-- ? ############################################# -->
+<!-- ? Main Area -->
+<h2 id="usage" class="tsd-anchor-link">Usage<a href="#usage" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p>There are two ways to use this template:</p>
+<h3 id="a-copy-to-an-existing-repository" class="tsd-anchor-link">A. Copy to an Existing Repository<a href="#a-copy-to-an-existing-repository" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<p>If you already have an existing repository, you can easily copy and paste the
+specific files you need, or <a href="../../archive/refs/heads/main.zip">download</a> the
+repository as a ZIP file.</p>
+<h3 id="b-start-a-new-repository" class="tsd-anchor-link">B. Start a New Repository<a href="#b-start-a-new-repository" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<p>This repository is marked as a <strong>template</strong>, which allows you to select it when
+creating a new repository within the organization via GitHub. For external
+collaborators, use the <strong>Use this template</strong> button at the top right of this
+page.</p>
+<div class="tsd-alert tsd-alert-important"><div class="tsd-alert-title"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><use href="assets/icons.svg#icon-alertImportant"></use></svg><span>Important</span></div><p></p>
+<p>Do not clone this repository directly unless you intend to contribute to the
+template itself.</p>
+</div>
+<p align="right">[<a href="#readme-top">back to top</a>]</p>
+<hr>
+<h2 id="what-is-included" class="tsd-anchor-link">What Is Included<a href="#what-is-included" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<table>
+<thead>
+<tr>
+<th>Path</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>.devcontainer/</code></td>
+<td>Dev container with Node.js via asdf, pre-installed VS Code extensions</td>
+</tr>
+<tr>
+<td><code>.github/workflows/ci-general.yml</code></td>
+<td>PR checks for formatting, linting, typecheck, unused deps, etc.</td>
+</tr>
+<tr>
+<td><code>.github/workflows/ci-privileged.yml</code></td>
+<td>Label automation, dependency review, PR title linting</td>
+</tr>
+<tr>
+<td><code>.github/workflows/ci-release.yml</code></td>
+<td>Release workflow with semantic versioning via semantic-release</td>
+</tr>
+<tr>
+<td><code>.github/workflows/ci-test.yml</code></td>
+<td>Test workflow running the test script specified in <code>package.json</code></td>
+</tr>
+<tr>
+<td><code>.github/dependabot.yml</code></td>
+<td>Weekly dependency updates for GitHub Actions and npm packages</td>
+</tr>
+<tr>
+<td><code>.github/labeler.yml</code></td>
+<td>Automatic PR labeling by branch name, title, and changed files</td>
+</tr>
+<tr>
+<td><code>.github/CODEOWNERS</code></td>
+<td>Code ownership definitions for automatic PR review assignments</td>
+</tr>
+<tr>
+<td><code>.husky/</code></td>
+<td>Git hooks for conventional commit message linting and lint-staged</td>
+</tr>
+<tr>
+<td><code>project/</code></td>
+<td>Minimal project setup that aligns with tooling configuration</td>
+</tr>
+<tr>
+<td><code>scripts/linux/setup.sh</code></td>
+<td>Environment setup script for local development</td>
+</tr>
+<tr>
+<td><code>scripts/linux/package/release.sh</code></td>
+<td>Release packaging script</td>
+</tr>
+<tr>
+<td><code>scripts/linux/package/smoke.sh</code></td>
+<td>Smoke test script for release packages</td>
+</tr>
+<tr>
+<td><code>.cspell.json</code></td>
+<td>Spell check configuration</td>
+</tr>
+<tr>
+<td><code>.editorconfig</code></td>
+<td>Editor formatting configuration</td>
+</tr>
+<tr>
+<td><code>.markdownlint.json</code></td>
+<td>Markdown linting rules</td>
+</tr>
+<tr>
+<td><code>commitlint.config.js</code></td>
+<td>Conventional commit configuration with a commitizen prompt wizard</td>
+</tr>
+<tr>
+<td><code>esbuild.config.js</code></td>
+<td>Esbuild configuration for bundling</td>
+</tr>
+<tr>
+<td><code>eslint.config.js</code></td>
+<td>ESLint configuration for linting</td>
+</tr>
+<tr>
+<td><code>jest.config.js</code></td>
+<td>Jest configuration for testing</td>
+</tr>
+<tr>
+<td><code>prettier.config.js</code></td>
+<td>Formatting rules</td>
+</tr>
+<tr>
+<td><code>knip.json</code></td>
+<td>Unused dependency and export detection</td>
+</tr>
+<tr>
+<td><code>release.config.js</code></td>
+<td>Semantic-release configuration</td>
+</tr>
+<tr>
+<td><code>typedoc.json</code></td>
+<td>Documentation generation which can be used with GitHub pages</td>
+</tr>
+</tbody>
+</table>
+<div class="tsd-alert tsd-alert-note"><div class="tsd-alert-title"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><use href="assets/icons.svg#icon-alertNote"></use></svg><span>Note</span></div><p></p>
+<p>If you are outside the organization you can checkout the
+<a href="https://github.com/nlobby4/readme-template">readme template</a> for common
+GitHub markdown files and templates. These get applied to all repositories in
+the organization by default but not outside of it.</p>
+</div>
+<p align="right">[<a href="#readme-top">back to top</a>]</p>
+<hr>
+<h2 id="apply-these-changes" class="tsd-anchor-link">Apply These Changes<a href="#apply-these-changes" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p>After using this template to start a new project, you will have to make some
+minor adjustments. The files include <code>TODO:</code> comments with instructions for easy
+lookup. These comments can be removed once you have acknowledged their purpose.</p>
+<p>The following table outlines the files you should modify and the changes you
+need to make:</p>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>.github/CODEOWNERS</code></td>
+<td>Add code owners</td>
+</tr>
+<tr>
+<td><code>.github/dependabot.yml</code></td>
+<td>Add ignore rules if needed</td>
+</tr>
+<tr>
+<td><code>.gitattributes</code></td>
+<td>Append &quot;export-ignore&quot;</td>
+</tr>
+<tr>
+<td><code>.licenseheader</code></td>
+<td>Update license header to match <code>LICENSE</code></td>
+</tr>
+<tr>
+<td><code>.mailmap</code></td>
+<td>Alias your flockmod username</td>
+</tr>
+<tr>
+<td><code>AUTHORS</code></td>
+<td>Add project maintainers</td>
+</tr>
+<tr>
+<td><code>dictionary.txt</code></td>
+<td>Maintain a dictionary of project-specific words</td>
+</tr>
+<tr>
+<td><code>jest.config.js</code></td>
+<td>Adjust required test coverage goals</td>
+</tr>
+<tr>
+<td><code>package.json</code></td>
+<td>Update values to reference your project</td>
+</tr>
+<tr>
+<td><code>LICENSE</code></td>
+<td><a href="https://choosealicense.com/">Choose a license</a></td>
+</tr>
+<tr>
+<td><code>README_TEMPLATE.md</code></td>
+<td>Use this as the base for your own <code>README.md</code></td>
+</tr>
+<tr>
+<td><code>release.config.js</code></td>
+<td>Configure npm publishing if needed</td>
+</tr>
+</tbody>
+</table>
+<div class="tsd-alert tsd-alert-note"><div class="tsd-alert-title"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><use href="assets/icons.svg#icon-alertNote"></use></svg><span>Note</span></div><p></p>
+<p>The community markdown files and PR/issue templates are provided by the
+organizations <a href="https://github.com/nlobby4/.github">.github</a> repository. If you
+need to adjust them, copy the respective file into the <code>.github</code> directory and
+make the necessary changes.</p>
+</div>
+<h3 id="js-configuration" class="tsd-anchor-link">JS configuration<a href="#js-configuration" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<p>This template is preconfigured for TypeScript, but can be easily adapted for
+JavaScript by using <code>index.js</code> as your export barrel, replacing all mentions of
+<code>index.ts</code> with <code>index.js</code> and pasting <code>js.tsconfig.json</code> into the
+<code>tsconfig.json</code> in <code>project/src/</code>.</p>
+<h3 id="pick-correct-package-properties" class="tsd-anchor-link">Pick correct package properties<a href="#pick-correct-package-properties" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<p>The <code>package.json</code> has several fields that control how your package is resolved
+by consumers. For most cases the provided dual <code>exports</code> field with the <code>main</code>
+fallback is sufficient.</p>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>exports</code></td>
+<td>Defines the public API of your package and how it is resolved by modern tools. Supports conditional exports for ESM/CJS dual builds and subpath exports.</td>
+</tr>
+<tr>
+<td><code>main</code></td>
+<td>Legacy entry point for older tools that do not support <code>exports</code>. Keep as a fallback.</td>
+</tr>
+<tr>
+<td><code>bin</code></td>
+<td>Maps command names to executable files. Only needed for CLI tools.</td>
+</tr>
+<tr>
+<td><code>man</code> and <code>directories.man</code></td>
+<td>Defines Unix man pages for CLI tools. Only needed for CLI tools that ship documentation.</td>
+</tr>
+<tr>
+<td><code>files</code></td>
+<td>Controls which files are included when publishing to npm. Make sure to include all necessary files and exclude development-only files.</td>
+</tr>
+</tbody>
+</table>
+<p align="right">[<a href="#readme-top">back to top</a>]</p>
+<hr>
+<h2 id="for-outside-users" class="tsd-anchor-link">For Outside Users<a href="#for-outside-users" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<h3 id="labeler" class="tsd-anchor-link">Labeler<a href="#labeler" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<p>Ensure your repository has the following labels defined, as they are used by the
+automated labeler and referenced in issue and PR templates. You can set these up
+in the repositories issue tab:</p>
+<p><code>feat</code> <code>fix</code> <code>docs</code> <code>chore</code> <code>ci</code> <code>build</code> <code>refactor</code> <code>perf</code> <code>test</code> <code>style</code>
+<code>revert</code> <code>breaking-change</code> <code>dependencies</code> <code>release</code></p>
+<h3 id="semantic-release" class="tsd-anchor-link">Semantic Release<a href="#semantic-release" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<p>We are using a GitHub App for authentication in the release workflow, as
+semantic-release does not work on protected branches with the default
+<code>GITHUB_TOKEN</code>. For simplicity, you can either remove the release workflow, or
+follow
+<a href="https://gist.github.com/fq-stong/4e75263d42846eabd55376bc70081b5c">this guide</a>
+to setup your own GitHub App and add the necessary secrets to your repository.</p>
+<div class="tsd-alert tsd-alert-important"><div class="tsd-alert-title"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><use href="assets/icons.svg#icon-alertImportant"></use></svg><span>Important</span></div><p></p>
+<p>The provided release workflow will not work outside of the nlobby4
+organization</p>
+</div>
+<p align="right">[<a href="#readme-top">back to top</a>]</p>
+<hr>
+<!-- ? ############################################# -->
+<!-- ? Footer -->
+<div align="right">
+<p><img src="https://media.githubusercontent.com/media/nlobby4/organization/refs/heads/main/project/repo/readme/footer-readme.png" alt="footer"></p>
+</div>
+<!-- ? ############################################# -->
+<!-- ? References -->
+</div></div><div class="col-sidebar"><div class="page-menu"><div class="tsd-navigation settings"><details class="tsd-accordion"><summary class="tsd-accordion-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-chevronDown"></use></svg><h3>Settings</h3></summary><div class="tsd-accordion-details"><div class="tsd-filter-visibility"><span class="settings-label">Member Visibility</span><ul id="tsd-filter-options"><li class="tsd-filter-item"><label class="tsd-filter-input"><input type="checkbox" id="tsd-filter-inherited" name="inherited" checked/><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect class="tsd-checkbox-background" width="30" height="30" x="1" y="1" rx="6" fill="none"></rect><path class="tsd-checkbox-checkmark" d="M8.35422 16.8214L13.2143 21.75L24.6458 10.25" stroke="none" stroke-width="3.5" stroke-linejoin="round" fill="none"></path></svg><span>Inherited</span></label></li><li class="tsd-filter-item"><label class="tsd-filter-input"><input type="checkbox" id="tsd-filter-external" name="external"/><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect class="tsd-checkbox-background" width="30" height="30" x="1" y="1" rx="6" fill="none"></rect><path class="tsd-checkbox-checkmark" d="M8.35422 16.8214L13.2143 21.75L24.6458 10.25" stroke="none" stroke-width="3.5" stroke-linejoin="round" fill="none"></path></svg><span>External</span></label></li></ul></div><div class="tsd-theme-toggle"><label class="settings-label" for="tsd-theme">Theme</label><select id="tsd-theme"><option value="os">OS</option><option value="light">Light</option><option value="dark">Dark</option></select></div></div></details></div><details open class="tsd-accordion tsd-page-navigation"><summary class="tsd-accordion-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-chevronDown"></use></svg><h3>On This Page</h3></summary><div class="tsd-accordion-details"><a href="#usage"><span>Usage</span></a><ul><li><a href="#a-copy-to-an-existing-repository"><span>A. <wbr/>Copy to an <wbr/>Existing <wbr/>Repository</span></a></li><li><a href="#b-start-a-new-repository"><span>B. <wbr/>Start a <wbr/>New <wbr/>Repository</span></a></li></ul><a href="#what-is-included"><span>What <wbr/>Is <wbr/>Included</span></a><a href="#apply-these-changes"><span>Apply <wbr/>These <wbr/>Changes</span></a><ul><li><a href="#js-configuration"><span>JS configuration</span></a></li><li><a href="#pick-correct-package-properties"><span>Pick correct package properties</span></a></li></ul><a href="#for-outside-users"><span>For <wbr/>Outside <wbr/>Users</span></a><ul><li><a href="#labeler"><span>Labeler</span></a></li><li><a href="#semantic-release"><span>Semantic <wbr/>Release</span></a></li></ul></div></details></div><div class="site-menu"><nav class="tsd-navigation"><a href="modules.html">@nlobby4/node-package-template - v1.0.0</a><ul class="tsd-small-nested-navigation" id="tsd-nav-container"><li>Loading...</li></ul></nav></div></div></div><footer><p class="tsd-generator">Generated using <a href="https://typedoc.org/" target="_blank">TypeDoc</a></p></footer><div class="overlay"></div><script>
+          try {
+            const generateLinkElement = document.querySelector(".tsd-generator a");
+            const link = document.createElement("a");
+            Object.assign(link, {
+              href: "https://github.com/dmnsgn/typedoc-material-theme",
+              target: "_blank",
+              rel: "noreferrer",
+              innerText: "typedoc-material-theme."
+            });
+            generateLinkElement.insertAdjacentElement("afterend", link);
+            generateLinkElement.insertAdjacentText("afterend", " with ");
+          } catch (error) {
+
+          }
+        </script></body></html>

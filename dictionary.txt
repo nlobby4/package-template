@@ -1,0 +1,35 @@
+# --------------------------------------------------
+# Repository dictionary.
+#
+# This file lists project-specific words that should be
+# treated as valid by cspell.
+# --------------------------------------------------
+
+adoc
+amannn
+Anson
+astextplain
+bibtex
+dbaeumer
+esbenp
+exquz3me
+flockmod
+gitmessage
+joshbolduc
+kohler
+licenseheader
+maxtimeout
+mintimeout
+nlobby4
+nojekyll
+Orta
+reshim
+sphoon
+webpro
+
+# TODO: Add project specific words here
+slugified
+slugifies
+brulee
+brûlée
+Crème

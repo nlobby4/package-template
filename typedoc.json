@@ -1,0 +1,17 @@
+{
+  "$schema": "https://typedoc.org/schema.json",
+  "entryPointStrategy": "expand",
+  "entryPoints": ["./project/src"],
+  "excludeInternal": true,
+  "excludePrivate": true,
+  "excludeProtected": true,
+  "includeVersion": true,
+  "out": "docs",
+  "plugin": [
+    "typedoc-material-theme"
+  ],
+  "themeColor": "#6E56AF",
+  "validation": {
+    "invalidPath": false
+  }
+}

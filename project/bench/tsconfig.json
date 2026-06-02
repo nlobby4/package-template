@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "types": [
+      "node"
+    ],
+    "verbatimModuleSyntax": false,
+    "checkJs": false,
+    "noEmit": true
+  },
+  "extends": "../../tsconfig.node.json",
+  "include": [
+    "./**/*"
+  ]
+}
